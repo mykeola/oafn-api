@@ -1,0 +1,33 @@
+{
+    "directories": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "farm_name": "Michael Oladimeji Farms"
+        },
+        {
+            "id": 2,
+            "user_id": 2,
+            "farm_name": "Danjuma Farms"
+        }
+    ],
+    "members": [
+        {
+            "id": 1,
+            "user_id": 2,
+            "organization_name": "Danjuma Farms"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "directory_profile_id": 1,
+            "name": "Test"
+        },
+        {
+            "id": 2,
+            "directory_profile_id": 2,
+            "name": "Beans"
+        }
+    ]
+}
