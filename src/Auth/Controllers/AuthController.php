@@ -67,9 +67,7 @@ class AuthController extends Controller
 
     public function redirectGoogle()
     {
-        return response()->json([
-            'url' => Socialite::driver('google')->stateless()->redirect()->getTargetUrl()
-        ]);
+        return Socialite::driver('google')->stateless()->redirect();
     }
 
     public function handleGoogleCallback()
